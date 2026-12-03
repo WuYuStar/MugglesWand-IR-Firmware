@@ -1,5 +1,7 @@
 # MugglesWand-IR 魔杖固件
 
+> 此仓库保留魔杖固件的历史记录。最新稳定版 **6.4**、魔杖源码、手势训练工具和红外配件请从 [MugglesWand-IR 主仓库](https://github.com/WuYuStar/MugglesWand-IR) 获取。
+
 ESP32-S3 魔杖固件源码，属于 [MugglesWand-IR 项目](https://github.com/WuYuStar/MugglesWand-IR)，基于 [zoushui 的 MugglesWand-src](https://github.com/zou-shui/MugglesWand-src) 扩展。魔杖识别挥杖动作，提供照明、空中光绘、蓝牙鼠标和音量控制；网页还能设置手势与灯效、配置 Home Assistant，并通过 ESP-NOW 连接红外配件。
 
 ## 使用魔杖
